@@ -13,8 +13,12 @@
   "labels": {},
   "primary": [],
   "presets": [],
-  "hideSections": [],
-  "hidePages": [],
+  "hideSections": [
+    "copyStyle"
+  ],
+  "hidePages": [
+    "flow"
+  ],
   "hideAnims": [],
   "buttonOrder": [
     "text",
@@ -74,6 +78,15 @@
     "bgDim": 55,
     "nameFont": "default",
     "logo": ""
+  },
+  "stone": {
+    "on": true,
+    "acc": "225,230,240",
+    "fx": "ash",
+    "fxAmt": 100,
+    "bgm": "gray",
+    "sbm": "idle",
+    "lock": true
   },
   "theme": {
     "bg": "#0A0A0A",
