@@ -46,7 +46,7 @@
     "avatarShape": "circle",
     "avatarSize": 36,
     "showVersion": true,
-    "showAnchor": true,
+    "showAnchor": false,
     "order": [
       "header",
       "settings",
@@ -76,7 +76,7 @@
     "bgImage": "",
     "bgBlur": 12,
     "bgDim": 55,
-    "nameFont": "default",
+    "nameFont": "mono",
     "logo": ""
   },
   "stone": {
@@ -86,7 +86,7 @@
     "fxAmt": 100,
     "bgm": "gray",
     "sbm": "idle",
-    "lock": true
+    "lock": false
   },
   "theme": {
     "bg": "#0A0A0A",
