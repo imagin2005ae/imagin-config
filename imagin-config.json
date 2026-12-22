@@ -13,12 +13,8 @@
   "labels": {},
   "primary": [],
   "presets": [],
-  "hideSections": [
-    "copyStyle"
-  ],
-  "hidePages": [
-    "flow"
-  ],
+  "hideSections": [],
+  "hidePages": [],
   "hideAnims": [],
   "buttonOrder": [
     "text",
@@ -46,7 +42,7 @@
     "avatarShape": "circle",
     "avatarSize": 36,
     "showVersion": true,
-    "showAnchor": false,
+    "showAnchor": true,
     "order": [
       "header",
       "settings",
@@ -76,7 +72,7 @@
     "bgImage": "",
     "bgBlur": 12,
     "bgDim": 55,
-    "nameFont": "mono",
+    "nameFont": "default",
     "logo": ""
   },
   "stone": {
