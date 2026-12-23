@@ -14,7 +14,9 @@
   "primary": [],
   "presets": [],
   "hideSections": [],
-  "hidePages": [],
+  "hidePages": [
+    "flow"
+  ],
   "hideAnims": [],
   "buttonOrder": [
     "text",
